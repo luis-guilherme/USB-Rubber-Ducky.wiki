@@ -19,7 +19,7 @@ The USB Rubber Ducky isn't your ordinary [HID (Human Interface Device)](http://e
 *   [Product Page at the HakShop](http://hakshop.com/products/usb-rubber-ducky)
 *   [Message Board at the Hak5 Forums](http://forums.hak5.org/index.php?showforum=56)
 *   [DuckyScript](https://github.com/hak5darren/USB-Rubber-Ducky/wiki/Duckyscript) - The Rubber Ducky Scripting Language
-*   [Payloads](https://github.com/hak5darren/USB-Rubber-Ducky/wiki/Payloads) -> * [My First Payload](https://github.com/hak5darren/USB-Rubber-Ducky/wiki/My-first-payload)
+*   [Payloads](https://github.com/luis-guilherme/USB-Rubber-Ducky/wiki/Payloads) -> * [My First Payload](https://github.com/hak5darren/USB-Rubber-Ducky/wiki/My-first-payload)
 *   [Tutorials](https://github.com/hak5darren/USB-Rubber-Ducky/wiki/Tutorials) - How-To guides
 *   [Hardware](https://github.com/hak5darren/USB-Rubber-Ducky/wiki/Hardware)
 *   [Downloads](https://github.com/hak5darren/USB-Rubber-Ducky/wiki/Downloads) - Duckencoder and Firmware releases
